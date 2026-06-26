@@ -2,7 +2,6 @@
 
 <img src="Pictures/title_01.png" alt="title" border="0">
 
-<p float="left"><img src="https://img.shields.io/badge/python-v3.9+-red"> <img src="https://img.shields.io/badge/pytorch-v2.6+-blue">
 
 # Tongue Diagnosis
 This paper proposes the **RAM-Tongue** framework, which incorporates a Region-Aware Visual Alignment module and a Multimodal Joint Reasoning module. The former utilizes a frozen Vision Transformer alongside bidirectional cross-attention to achieve explicit anatomical region partitioning, thereby enhancing fine-grained vision-semantic alignment accuracy. The latter effectively extracts multi-scale texture features via an independent CNN branch and integrates them with clinical inquiries within a Large Language Model (LLM). This integration promotes comprehensive joint reasoning, facilitating structured and interpretable question-answering (QA) interactions.
