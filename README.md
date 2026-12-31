@@ -8,10 +8,6 @@
 # Tongue Diagnosis
 This paper proposes the **RAM-Tongue** framework, which incorporates a Region-Aware Visual Alignment module and a Multimodal Joint Reasoning module. The former utilizes a frozen Vision Transformer alongside bidirectional cross-attention to achieve explicit anatomical region partitioning, thereby enhancing fine-grained vision-semantic alignment accuracy. The latter effectively extracts multi-scale texture features via an independent CNN branch and integrates them with clinical inquiries within a Large Language Model (LLM). This integration promotes comprehensive joint reasoning, facilitating structured and interpretable question-answering (QA) interactions.
 
-<img src="Pictures/overview_01.png" alt="fig2" width="90%" border="0">
-
-**Fig.1**.  Overview of the proposed tongue diagnosis framework. The framework addresses the lack of fine-grained regional features by enabling detailed regional analysis of tongue images, overcoming the limitations of coarse partitioning. It also tackles the problem of uninterpretable black-box reasoning by incorporating visualizable reasoning processes to enhance clinical trustworthiness, and resolves the scarcity of high-quality QA data through systematic data construction and enhancement, ultimately achieving improved model performance and generalization.
-
 ## ✨ Overview
 <img src="Pictures/framework_final2_01.png" alt="fig2" width="95%" border="0">
 
