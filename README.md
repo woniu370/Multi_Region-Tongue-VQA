@@ -11,26 +11,26 @@ This paper proposes the **RAM-Tongue** framework, which incorporates a Region-Aw
 ## ✨ Overview
 <img src="Pictures/framework_final2_01_01.png" alt="fig2" width="95%" border="0">
 
-**Fig. 2.**  Overall architecture of the proposed region-aware multimodal framework for intelligent tongue diagnosis. The framework primarily consists of four core components: (1) Visual-Textual Encoder, (2) Region-Aware Fusion Module, (3) CNN Diagnostic Prior Module, and (4) Multi-task Language Decoder.
+**Fig. 1.**  Overall architecture of the proposed region-aware multimodal framework for intelligent tongue diagnosis. The framework primarily consists of four core components: (1) Visual-Textual Encoder, (2) Region-Aware Fusion Module, (3) CNN Diagnostic Prior Module, and (4) Multi-task Language Decoder.
 
 ## 📊 Experiments
 <div align="center">
 <img src="Pictures/data_process_01.png" alt="fig3" width="95%" border="0">
 </div>
 
-**Fig. 3.**   Overview of the proposed tongue diagnosis framework, including tongue segmentation, upright detection and reorientation, and five-region segmentation.
+**Fig. 2.**   Overview of the proposed tongue diagnosis framework, including tongue segmentation, upright detection and reorientation, and five-region segmentation.
 
 <div align="center">
 <img src="Pictures/top_01.png" alt="fig4" width="85%" border="0">
 </div>
 
-**Fig.4.**   Comparison between traditional global-label tongue diagnosis and our region-aware, fine-grained diagnostic paradigm. The proposed formulation leverages region priors R_u for anatomical interpretability and fine-grained labels Y_u for localized pathological supervision..
+**Fig. 3.**   Comparison between traditional global-label tongue diagnosis and our region-aware, fine-grained diagnostic paradigm. The proposed formulation leverages region priors R_u for anatomical interpretability and fine-grained labels Y_u for localized pathological supervision..
 
 <div align="center">
 <img src="Pictures/region_grounding_01.png" alt="fig5" width="80%" border="0">
 </div>
 
-**Fig. 5.**   Region-aware attention grounding across representative diagnostic syndromes. 
+**Fig. 4.**   Region-aware attention grounding across representative diagnostic syndromes. 
 (a) Input images with anatomical region partitioning aligned with TCM organ mappings. 
 (b) Attention maps of the proposed Region Fusion model: activation weights accurately. 
 (c) Attention maps of the Global ViT baseline: weights distribute diffusely or focus 
@@ -40,13 +40,13 @@ on irrelevant boundary artifacts..
 <img src="Pictures/Region-Structured Text Generation_01.png" alt="fig7" width="100%" border="0">
 </div>
 
-**Fig. 6.**   Qualitative comparison of region-aware diagnostic reasoning among General VLM, Tongue VLM, and our proposed method. The General VLM provides only generalized, global diagnostic conclusions without regional specificity. While the Tongue VLM organizes outputs by region, it exhibits factual inaccuracies in its diagnostic descriptions (highlighted in red). In contrast, our model successfully generates structured, region-by-region diagnostic descriptions while maintaining high clinical accuracy, strictly conforming to TCM syndrome differentiation.
+**Fig. 5.**   Qualitative comparison of region-aware diagnostic reasoning among General VLM, Tongue VLM, and our proposed method. The General VLM provides only generalized, global diagnostic conclusions without regional specificity. While the Tongue VLM organizes outputs by region, it exhibits factual inaccuracies in its diagnostic descriptions (highlighted in red). In contrast, our model successfully generates structured, region-by-region diagnostic descriptions while maintaining high clinical accuracy, strictly conforming to TCM syndrome differentiation.
 
 <div align="center">
 <img src="Pictures/perturb_grouped_bar_01.png" alt="fig8" width="90%" border="0">
 </div>
 
-**Fig. 7.**   Model robustness under visual perturbations. RAM-Tongue and Qwen3-VL-FT are evaluated under three perturbation conditions: Gaussian blur (1.5), brightness enhancement (+30%), and random occlusion (15%). Performance is evaluated via BLEU-4, ROUGE-L, classification agreement, and structural integrity.
+**Fig. 6.**   Model robustness under visual perturbations. RAM-Tongue and Qwen3-VL-FT are evaluated under three perturbation conditions: Gaussian blur (1.5), brightness enhancement (+30%), and random occlusion (15%). Performance is evaluated via BLEU-4, ROUGE-L, classification agreement, and structural integrity.
 
 
 
